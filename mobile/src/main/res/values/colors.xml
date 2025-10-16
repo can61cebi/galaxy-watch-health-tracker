@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Material 3 primary colors -->
+    <color name="md_theme_light_primary">#006C51</color>
+    <color name="md_theme_light_onPrimary">#FFFFFF</color>
+    <color name="md_theme_light_primaryContainer">#7EF8CE</color>
+    <color name="md_theme_light_onPrimaryContainer">#002117</color>
+
+    <!-- Material 3 secondary colors -->
+    <color name="md_theme_light_secondary">#4A635A</color>
+    <color name="md_theme_light_onSecondary">#FFFFFF</color>
+    <color name="md_theme_light_secondaryContainer">#CCE8DD</color>
+    <color name="md_theme_light_onSecondaryContainer">#062018</color>
+
+    <!-- Material 3 error colors -->
+    <color name="md_theme_light_error">#BA1A1A</color>
+    <color name="md_theme_light_onError">#FFFFFF</color>
+    <color name="md_theme_light_errorContainer">#FFDAD6</color>
+    <color name="md_theme_light_onErrorContainer">#410002</color>
+
+    <!-- Material 3 background colors -->
+    <color name="md_theme_light_background">#FBFDF9</color>
+    <color name="md_theme_light_onBackground">#191C1A</color>
+    <color name="md_theme_light_surface">#FBFDF9</color>
+    <color name="md_theme_light_onSurface">#191C1A</color>
+
+    <!-- Dark theme colors -->
+    <color name="md_theme_dark_primary">#61DBB2</color>
+    <color name="md_theme_dark_onPrimary">#00382A</color>
+    <color name="md_theme_dark_primaryContainer">#00513C</color>
+    <color name="md_theme_dark_onPrimaryContainer">#7EF8CE</color>
+
+    <color name="md_theme_dark_secondary">#B1CCC1</color>
+    <color name="md_theme_dark_onSecondary">#1C352C</color>
+    <color name="md_theme_dark_secondaryContainer">#334B43</color>
+    <color name="md_theme_dark_onSecondaryContainer">#CCE8DD</color>
+
+    <color name="md_theme_dark_error">#FFB4AB</color>
+    <color name="md_theme_dark_onError">#690005</color>
+    <color name="md_theme_dark_errorContainer">#93000A</color>
+    <color name="md_theme_dark_onErrorContainer">#FFDAD6</color>
+
+    <color name="md_theme_dark_background">#191C1A</color>
+    <color name="md_theme_dark_onBackground">#E1E3DF</color>
+    <color name="md_theme_dark_surface">#191C1A</color>
+    <color name="md_theme_dark_onSurface">#E1E3DF</color>
+</resources>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:scaleX="0.5"
+        android:scaleY="0.5"
+        android:translateX="27"
+        android:translateY="27">
+        <!-- Heart icon for health tracker -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M54,92L50,88.4C30,70.8 16,58.4 16,43C16,30.8 25.2,21.6 37.4,21.6C44.4,21.6 51,24.8 54,30C57,24.8 63.6,21.6 70.6,21.6C82.8,21.6 92,30.8 92,43C92,58.4 78,70.8 58,88.4L54,92Z" />
+        <!-- Pulse line -->
+        <path
+            android:fillColor="#61DBB2"
+            android:pathData="M24,54L34,54L40,46L46,62L52,54L62,54"
+            android:strokeWidth="3"
+            android:strokeColor="#61DBB2"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+    </group>
+</vector>
